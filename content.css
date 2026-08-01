@@ -1,0 +1,60 @@
+.ai-reply-button {
+  margin-left: 8px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid #d0d0d0;
+  background: #fff;
+  cursor: pointer;
+  font-size: 13px;
+}
+.ai-reply-button:hover {
+  background: #f1f3f4;
+}
+
+.ai-reply-panel {
+  position: fixed;
+  top: 80px;
+  right: 24px;
+  width: 340px;
+  max-height: 70vh;
+  overflow-y: auto;
+  background: #fff;
+  border: 1px solid #d0d0d0;
+  border-radius: 10px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.15);
+  padding: 14px;
+  z-index: 9999;
+  font-family: Arial, sans-serif;
+}
+.ai-reply-panel-title {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+.ai-reply-card {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+.ai-reply-label {
+  font-size: 12px;
+  color: #666;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+.ai-reply-body {
+  font-size: 13px;
+  white-space: pre-wrap;
+  margin-bottom: 8px;
+}
+.ai-reply-close {
+  width: 100%;
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #d0d0d0;
+  background: #fafafa;
+  cursor: pointer;
+}
+.ai-reply-error {
+  color: #b00020;
+}
